@@ -32,16 +32,16 @@
       <code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>GSAP</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/zizi0209/digital-bookshelf">digital-bookshelf</a></strong> &nbsp;·&nbsp; <a href="https://digital-bookshelf-3d.vercel.app"><sub>Live ↗</sub></a><br />
-      <sub>Interactive 3D digital bookshelf featuring page-flip &amp; PDF reading experience.</sub><br /><br />
-      <code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Convex</code>
+      <strong><a href="https://ctuni.vercel.app/">CTUni</a></strong> &nbsp;·&nbsp; <a href="https://ctuni.vercel.app/"><sub>Live ↗</sub></a><br />
+      <sub>Academic dashboard, study analytics &amp; transcript PDF export platform.</sub><br /><br />
+      <code>Next.js</code> · <code>TypeScript</code> · <code>Convex</code> · <code>Clerk</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/zizi0209/MajorDiscoverVN">MajorDiscoverVN</a></strong> &nbsp;·&nbsp; <a href="https://major-discover-vn.vercel.app"><sub>Live ↗</sub></a><br />
-      <sub>AI-assisted university major discovery platform built with Google GenAI.</sub><br /><br />
-      <code>Next.js</code> · <code>TypeScript</code> · <code>Convex</code> · <code>GenAI</code>
+      <strong><a href="https://github.com/zizi0209/my-lingerie-shop">my-lingerie-shop</a></strong> &nbsp;·&nbsp; <a href="https://my-lingerie-shop.vercel.app"><sub>Live ↗</sub></a><br />
+      <sub>Full-stack e-commerce platform with store management, CMS &amp; REST API.</sub><br /><br />
+      <code>Next.js</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>PostgreSQL</code>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/zizi0209/phuongvietit">phuongvietit</a></strong><br />
