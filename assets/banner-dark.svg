@@ -1,0 +1,68 @@
+<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="840" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#0F1117"/>
+    </linearGradient>
+
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 35) rotate(135) scale(340 220)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 200) rotate(-25) scale(280 160)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="48" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dot-grid-dark" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.055"/>
+    </pattern>
+
+    <clipPath id="frame-clip-dark">
+      <rect x="1" y="1" width="838" height="208" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-dark)">
+    <!-- Base & Ambient Lighting -->
+    <rect x="1" y="1" width="838" height="208" rx="14" fill="url(#bg-dark)"/>
+    <rect x="1" y="1" width="838" height="208" rx="14" fill="url(#dot-grid-dark)"/>
+    <rect x="1" y="1" width="838" height="208" rx="14" fill="url(#glow-indigo)"/>
+    <rect x="1" y="1" width="838" height="208" rx="14" fill="url(#glow-emerald)"/>
+
+    <!-- Architectural Geometry (Right) -->
+    <circle cx="710" cy="105" r="118" stroke="#27272A" stroke-width="1"/>
+    <circle cx="710" cy="105" r="82" stroke="#27272A" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="710" cy="105" r="46" stroke="#3F3F46" stroke-width="1"/>
+    <line x1="570" y1="105" x2="838" y2="105" stroke="#27272A" stroke-width="1"/>
+    <line x1="710" y1="1" x2="710" y2="209" stroke="#27272A" stroke-width="1"/>
+    <circle cx="710" cy="105" r="3.5" fill="#818CF8"/>
+
+    <!-- Top Status Pill -->
+    <rect x="48" y="34" width="248" height="24" rx="12" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+    <circle cx="63" cy="46" r="3.5" fill="#10B981"/>
+    <text x="75" y="49.5" fill="#D4D4D8" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="1.2">FRONTEND DEVELOPER INTERN</text>
+
+    <!-- Top-Right Coordinate Label -->
+    <text x="792" y="42" text-anchor="end" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5">@zizi0209</text>
+
+    <!-- Main Identity -->
+    <text x="48" y="108" fill="#FAFAFA" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="40" font-weight="700" letter-spacing="-1">Zyth</text>
+    <text x="48" y="138" fill="#A1A1AA" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="400">Crafting clean web interfaces &amp; full-stack products · Next.js · React · Node.js</text>
+
+    <!-- Subtle Signature Rule -->
+    <rect x="48" y="160" width="212" height="1.5" rx="0.75" fill="url(#accent-line)"/>
+    <text x="48" y="181" fill="#71717A" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4">2yth-portfolio.vercel.app</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="838" height="208" rx="14" stroke="#27272A" stroke-width="1"/>
+</svg>
